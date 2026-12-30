@@ -95,7 +95,7 @@
     "find-my-way": "^9.7.0",
     "body-parser": "^1.20.6",
     "shell-quote": "^1.9.0",
-    "websocket-driver": "^0.7.5",
+    "websocket-driver": "0.8.3",
     "botbuilder": {
       "uuid": "^11.1.1"
     },
@@ -254,7 +254,7 @@
     "libpg-query": "^17.7.3",
     "libsodium-wrappers": "^0.7.13",
     "lodash.isequal": "^4.5.0",
-    "mongodb": "^6.8.1",
+    "mongodb": "7.8.0",
     "mongodb-connection-string-url": "^3.0.0",
     "ms": "^2.1.3",
     "mysql2": "^3.24.5",
